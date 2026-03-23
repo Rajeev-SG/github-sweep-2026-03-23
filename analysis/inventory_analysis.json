@@ -1,0 +1,3379 @@
+{
+  "repoCount": 3301,
+  "sourceCounts": {
+    "starred": 263,
+    "followed": 3038
+  },
+  "topLanguages": [
+    [
+      "Python",
+      737
+    ],
+    [
+      "Unknown",
+      673
+    ],
+    [
+      "JavaScript",
+      502
+    ],
+    [
+      "TypeScript",
+      298
+    ],
+    [
+      "Smarty",
+      220
+    ],
+    [
+      "Ruby",
+      162
+    ],
+    [
+      "HTML",
+      111
+    ],
+    [
+      "Rust",
+      97
+    ],
+    [
+      "Shell",
+      67
+    ],
+    [
+      "Go",
+      61
+    ],
+    [
+      "PHP",
+      53
+    ],
+    [
+      "Jupyter Notebook",
+      51
+    ],
+    [
+      "Swift",
+      44
+    ],
+    [
+      "CSS",
+      39
+    ],
+    [
+      "Objective-C",
+      32
+    ],
+    [
+      "Java",
+      29
+    ],
+    [
+      "C",
+      20
+    ],
+    [
+      "C++",
+      11
+    ],
+    [
+      "C#",
+      9
+    ],
+    [
+      "Dockerfile",
+      9
+    ]
+  ],
+  "topOwnersByRepoCount": [
+    [
+      "simonw",
+      945
+    ],
+    [
+      "addyosmani",
+      352
+    ],
+    [
+      "GH05T-97",
+      237
+    ],
+    [
+      "stape-io",
+      183
+    ],
+    [
+      "Dicklesworthstone",
+      175
+    ],
+    [
+      "steipete",
+      173
+    ],
+    [
+      "google-marketing-solutions",
+      144
+    ],
+    [
+      "InteractiveAdvertisingBureau",
+      68
+    ],
+    [
+      "karpathy",
+      63
+    ],
+    [
+      "Bukashk0zzz",
+      60
+    ],
+    [
+      "didomi",
+      51
+    ],
+    [
+      "giovaniortolani",
+      50
+    ],
+    [
+      "sahava",
+      49
+    ],
+    [
+      "daniellockyer",
+      45
+    ],
+    [
+      "juliencoquet",
+      44
+    ],
+    [
+      "coleam00",
+      44
+    ],
+    [
+      "Jude-Nwachukwu",
+      43
+    ],
+    [
+      "intellectronica",
+      42
+    ],
+    [
+      "analytics-debugger",
+      37
+    ],
+    [
+      "googleanalytics",
+      36
+    ]
+  ],
+  "categoryCounts": [
+    [
+      "ai_agents",
+      755
+    ],
+    [
+      "analytics_growth",
+      543
+    ],
+    [
+      "workflow_devtools",
+      518
+    ],
+    [
+      "frontend_app",
+      397
+    ],
+    [
+      "browser_automation",
+      168
+    ],
+    [
+      "infra_deploy",
+      146
+    ]
+  ],
+  "topOverall": [
+    {
+      "nameWithOwner": "steel-dev/steel-browser",
+      "description": "\ud83d\udd25 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
+      "url": "https://github.com/steel-dev/steel-browser",
+      "homepageUrl": "https://steel.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-11-01T18:15:29Z",
+      "pushedAt": "2026-03-20T14:17:21Z",
+      "updatedAt": "2026-03-23T01:54:28Z",
+      "stargazerCount": 6720,
+      "forkCount": 924,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-tools"
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "llm"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "steel-dev",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools",
+        "infra_deploy"
+      ],
+      "score": 10.903
+    },
+    {
+      "nameWithOwner": "browser-use/browser-use",
+      "description": "\ud83c\udf10 Make websites accessible for AI agents. Automate tasks online with ease.",
+      "url": "https://github.com/browser-use/browser-use",
+      "homepageUrl": "https://browser-use.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-10-31T16:00:56Z",
+      "pushedAt": "2026-03-22T21:21:40Z",
+      "updatedAt": "2026-03-23T01:54:58Z",
+      "stargazerCount": 82619,
+      "forkCount": 9677,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-tools"
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "browser-use"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "playwright"
+        },
+        {
+          "name": "python"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "browser-use",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.859
+    },
+    {
+      "nameWithOwner": "steipete/summarize",
+      "description": "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.",
+      "url": "https://github.com/steipete/summarize",
+      "homepageUrl": "https://summarize.sh",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-12-17T12:19:51Z",
+      "pushedAt": "2026-03-18T05:34:37Z",
+      "updatedAt": "2026-03-23T00:36:47Z",
+      "stargazerCount": 5192,
+      "forkCount": 334,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "cli"
+        },
+        {
+          "name": "summarize"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "steipete",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.836
+    },
+    {
+      "nameWithOwner": "cline/cline",
+      "description": "Autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser, and more with your permission every step of the way.",
+      "url": "https://github.com/cline/cline",
+      "homepageUrl": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-07-06T07:28:10Z",
+      "pushedAt": "2026-03-22T22:20:59Z",
+      "updatedAt": "2026-03-23T01:23:55Z",
+      "stargazerCount": 59247,
+      "forkCount": 6013,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "cline",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.786
+    },
+    {
+      "nameWithOwner": "coollabsio/coolify",
+      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 280+ one-click services on your own servers.",
+      "url": "https://github.com/coollabsio/coolify",
+      "homepageUrl": "https://coolify.io",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2021-01-25T20:54:01Z",
+      "pushedAt": "2026-03-20T15:39:04Z",
+      "updatedAt": "2026-03-22T23:48:42Z",
+      "stargazerCount": 51977,
+      "forkCount": 3860,
+      "primaryLanguage": {
+        "name": "PHP"
+      },
+      "repositoryTopics": [
+        {
+          "name": "coolify"
+        },
+        {
+          "name": "databases"
+        },
+        {
+          "name": "deployment"
+        },
+        {
+          "name": "docker"
+        },
+        {
+          "name": "docker-compose"
+        },
+        {
+          "name": "inertiajs"
+        },
+        {
+          "name": "laravel"
+        },
+        {
+          "name": "mariadb"
+        },
+        {
+          "name": "mysql"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "nodejs"
+        },
+        {
+          "name": "php"
+        },
+        {
+          "name": "postgres"
+        },
+        {
+          "name": "redis"
+        },
+        {
+          "name": "self-hosted"
+        },
+        {
+          "name": "self-hosting"
+        },
+        {
+          "name": "server"
+        },
+        {
+          "name": "static-site"
+        },
+        {
+          "name": "svelte"
+        },
+        {
+          "name": "svelte5"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "v4.x"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "coollabsio",
+      "source": "starred",
+      "tags": [
+        "workflow_devtools",
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 10.747
+    },
+    {
+      "nameWithOwner": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "homepageUrl": "https://npmjs.org/package/chrome-devtools-mcp",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-09-11T10:39:55Z",
+      "pushedAt": "2026-03-22T07:18:05Z",
+      "updatedAt": "2026-03-23T01:52:12Z",
+      "stargazerCount": 30827,
+      "forkCount": 1830,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "browser"
+        },
+        {
+          "name": "chrome"
+        },
+        {
+          "name": "chrome-devtools"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "devtools"
+        },
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "mcp-server"
+        },
+        {
+          "name": "puppeteer"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "ChromeDevTools",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.644
+    },
+    {
+      "nameWithOwner": "gitroomhq/postiz-app",
+      "description": "\ud83d\udce8 The ultimate social media scheduling tool, with a bunch of AI  \ud83e\udd16",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "homepageUrl": "https://postiz.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2023-07-08T17:24:22Z",
+      "pushedAt": "2026-03-22T06:32:31Z",
+      "updatedAt": "2026-03-23T01:51:57Z",
+      "stargazerCount": 27533,
+      "forkCount": 4864,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "open-source"
+        },
+        {
+          "name": "open-source-social-media-scheduling-tool"
+        },
+        {
+          "name": "oss"
+        },
+        {
+          "name": "redis"
+        },
+        {
+          "name": "scheduling-tool"
+        },
+        {
+          "name": "social-media-scheduling-tool"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "ownerLogin": "gitroomhq",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.62
+    },
+    {
+      "nameWithOwner": "badlogic/pi-mono",
+      "description": "AI agent toolkit: coding agent CLI, unified LLM API, TUI & web UI libraries, Slack bot, vLLM pods",
+      "url": "https://github.com/badlogic/pi-mono",
+      "homepageUrl": null,
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-08-09T14:03:50Z",
+      "pushedAt": "2026-03-23T01:50:50Z",
+      "updatedAt": "2026-03-23T01:54:38Z",
+      "stargazerCount": 27005,
+      "forkCount": 2862,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "badlogic",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.616
+    },
+    {
+      "nameWithOwner": "vercel/ai",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+      "url": "https://github.com/vercel/ai",
+      "homepageUrl": "https://ai-sdk.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2023-05-23T15:04:08Z",
+      "pushedAt": "2026-03-22T23:04:16Z",
+      "updatedAt": "2026-03-23T01:09:47Z",
+      "stargazerCount": 22907,
+      "forkCount": 4035,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "anthropic"
+        },
+        {
+          "name": "artificial-intelligence"
+        },
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "generative-ai"
+        },
+        {
+          "name": "generative-ui"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "language-model"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "openai"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "svelte"
+        },
+        {
+          "name": "typescript"
+        },
+        {
+          "name": "vercel"
+        },
+        {
+          "name": "vue"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "vercel",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.58
+    },
+    {
+      "nameWithOwner": "browserbase/stagehand",
+      "description": "The AI Browser Automation Framework",
+      "url": "https://github.com/browserbase/stagehand",
+      "homepageUrl": "https://stagehand.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-03-24T19:19:44Z",
+      "pushedAt": "2026-03-22T08:22:10Z",
+      "updatedAt": "2026-03-23T01:30:11Z",
+      "stargazerCount": 21657,
+      "forkCount": 1430,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agents"
+        },
+        {
+          "name": "ai"
+        },
+        {
+          "name": "llms"
+        },
+        {
+          "name": "playwright"
+        },
+        {
+          "name": "puppeteer"
+        },
+        {
+          "name": "selenium"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "browserbase",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.568
+    },
+    {
+      "nameWithOwner": "Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "homepageUrl": "https://www.skyvern.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-02-28T15:45:19Z",
+      "pushedAt": "2026-03-23T00:46:43Z",
+      "updatedAt": "2026-03-22T20:37:22Z",
+      "stargazerCount": 20892,
+      "forkCount": 1859,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "api"
+        },
+        {
+          "name": "automation"
+        },
+        {
+          "name": "browser"
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "computer"
+        },
+        {
+          "name": "gpt"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "playwright"
+        },
+        {
+          "name": "powerautomate"
+        },
+        {
+          "name": "puppeteer"
+        },
+        {
+          "name": "python"
+        },
+        {
+          "name": "rpa"
+        },
+        {
+          "name": "selenium"
+        },
+        {
+          "name": "vision"
+        },
+        {
+          "name": "workflow"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "ownerLogin": "Skyvern-AI",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.56
+    },
+    {
+      "nameWithOwner": "iOfficeAI/AionUi",
+      "description": "Free, local, open-source 24/7 Cowork app and OpenClaw for Gemini CLI, Claude Code, Codex, OpenCode, Qwen Code, Goose CLI, Auggie, and more | \ud83c\udf1f Star if you like it!",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "homepageUrl": "https://www.aionui.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-08-07T10:29:51Z",
+      "pushedAt": "2026-03-23T00:36:07Z",
+      "updatedAt": "2026-03-23T01:55:01Z",
+      "stargazerCount": 19717,
+      "forkCount": 1567,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "acp"
+        },
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agent"
+        },
+        {
+          "name": "chat"
+        },
+        {
+          "name": "chatbot"
+        },
+        {
+          "name": "claude-code"
+        },
+        {
+          "name": "clawd"
+        },
+        {
+          "name": "clawdbot"
+        },
+        {
+          "name": "codex"
+        },
+        {
+          "name": "cowork"
+        },
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "gemini-cli"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "nano-banana"
+        },
+        {
+          "name": "office"
+        },
+        {
+          "name": "openclaw"
+        },
+        {
+          "name": "opencode"
+        },
+        {
+          "name": "skills"
+        },
+        {
+          "name": "webui"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "iOfficeAI",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.547
+    },
+    {
+      "nameWithOwner": "OthmanAdi/planning-with-files",
+      "description": "Claude Code skill implementing Manus-style persistent markdown planning \u2014 the workflow pattern behind the $2B acquisition.",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2026-01-03T07:37:28Z",
+      "pushedAt": "2026-03-22T16:03:44Z",
+      "updatedAt": "2026-03-23T01:52:15Z",
+      "stargazerCount": 16824,
+      "forkCount": 1535,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "adal"
+        },
+        {
+          "name": "agent"
+        },
+        {
+          "name": "agent-skills"
+        },
+        {
+          "name": "agents"
+        },
+        {
+          "name": "antigravity"
+        },
+        {
+          "name": "claude"
+        },
+        {
+          "name": "claude-code"
+        },
+        {
+          "name": "claude-skills"
+        },
+        {
+          "name": "clawd"
+        },
+        {
+          "name": "clawdbot"
+        },
+        {
+          "name": "clawdbot-skill"
+        },
+        {
+          "name": "clawdhub"
+        },
+        {
+          "name": "codebuddy"
+        },
+        {
+          "name": "cursor"
+        },
+        {
+          "name": "factory-ai"
+        },
+        {
+          "name": "kilocode"
+        },
+        {
+          "name": "manus"
+        },
+        {
+          "name": "manus-ai"
+        },
+        {
+          "name": "moltbot"
+        },
+        {
+          "name": "moltbot-skills"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "OthmanAdi",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.513
+    },
+    {
+      "nameWithOwner": "microsoft/mcp-for-beginners",
+      "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
+      "url": "https://github.com/microsoft/mcp-for-beginners",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-04-04T20:46:17Z",
+      "pushedAt": "2026-03-21T09:33:28Z",
+      "updatedAt": "2026-03-23T01:38:11Z",
+      "stargazerCount": 15537,
+      "forkCount": 5071,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook"
+      },
+      "repositoryTopics": [
+        {
+          "name": "csharp"
+        },
+        {
+          "name": "java"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "javascript-applications"
+        },
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "mcp-client"
+        },
+        {
+          "name": "mcp-security"
+        },
+        {
+          "name": "mcp-server"
+        },
+        {
+          "name": "model"
+        },
+        {
+          "name": "model-context-protocol"
+        },
+        {
+          "name": "modelcontextprotocol"
+        },
+        {
+          "name": "python"
+        },
+        {
+          "name": "rust"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "microsoft",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.49
+    },
+    {
+      "nameWithOwner": "tobi/qmd",
+      "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
+      "url": "https://github.com/tobi/qmd",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-12-08T14:22:57Z",
+      "pushedAt": "2026-03-14T12:10:38Z",
+      "updatedAt": "2026-03-23T01:43:55Z",
+      "stargazerCount": 16527,
+      "forkCount": 991,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "tobi",
+      "source": "starred",
+      "tags": [
+        "workflow_devtools",
+        "infra_deploy",
+        "analytics_growth"
+      ],
+      "score": 10.465
+    },
+    {
+      "nameWithOwner": "PlasmoHQ/plasmo",
+      "description": "\ud83e\udde9 The Browser Extension Framework",
+      "url": "https://github.com/PlasmoHQ/plasmo",
+      "homepageUrl": "https://www.plasmo.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2022-05-02T11:05:23Z",
+      "pushedAt": "2026-03-22T13:57:39Z",
+      "updatedAt": "2026-03-22T23:37:03Z",
+      "stargazerCount": 12942,
+      "forkCount": 454,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "browser-extension"
+        },
+        {
+          "name": "bundler"
+        },
+        {
+          "name": "chrome-extension"
+        },
+        {
+          "name": "edge-addon"
+        },
+        {
+          "name": "firefox-addon"
+        },
+        {
+          "name": "parcel"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "sdk"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "PlasmoHQ",
+      "source": "starred",
+      "tags": [
+        "browser_automation",
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 10.456
+    },
+    {
+      "nameWithOwner": "mobile-dev-inc/Maestro",
+      "description": "Painless E2E Automation for Mobile and Web",
+      "url": "https://github.com/mobile-dev-inc/Maestro",
+      "homepageUrl": "https://maestro.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2022-03-31T18:17:40Z",
+      "pushedAt": "2026-03-20T17:07:49Z",
+      "updatedAt": "2026-03-23T01:39:33Z",
+      "stargazerCount": 12872,
+      "forkCount": 726,
+      "primaryLanguage": {
+        "name": "Kotlin"
+      },
+      "repositoryTopics": [
+        {
+          "name": "android"
+        },
+        {
+          "name": "blackbox-testing"
+        },
+        {
+          "name": "ios"
+        },
+        {
+          "name": "ui-automation"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "mobile-dev-inc",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.444
+    },
+    {
+      "nameWithOwner": "yusufkaraaslan/Skill_Seekers",
+      "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
+      "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "homepageUrl": "https://skillseekersweb.com/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-10-17T14:43:48Z",
+      "pushedAt": "2026-03-22T17:02:59Z",
+      "updatedAt": "2026-03-23T01:55:01Z",
+      "stargazerCount": 11169,
+      "forkCount": 1100,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai-tools"
+        },
+        {
+          "name": "ast-parser"
+        },
+        {
+          "name": "automation"
+        },
+        {
+          "name": "claude-ai"
+        },
+        {
+          "name": "claude-skills"
+        },
+        {
+          "name": "code-analysis"
+        },
+        {
+          "name": "conflict-detection"
+        },
+        {
+          "name": "documentation"
+        },
+        {
+          "name": "documentation-generator"
+        },
+        {
+          "name": "github"
+        },
+        {
+          "name": "github-scraper"
+        },
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "mcp-server"
+        },
+        {
+          "name": "multi-source"
+        },
+        {
+          "name": "ocr"
+        },
+        {
+          "name": "pdf"
+        },
+        {
+          "name": "python"
+        },
+        {
+          "name": "web-scraping"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "development"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "yusufkaraaslan",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.424
+    },
+    {
+      "nameWithOwner": "Dicklesworthstone/coding_agent_session_search",
+      "description": "Unified TUI and CLI to index and search your local coding agent session history across 11+ providers (Codex, Claude, Gemini, Cursor, Aider, etc.)",
+      "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+      "homepageUrl": null,
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-11-21T01:22:15Z",
+      "pushedAt": "2026-03-23T01:16:03Z",
+      "updatedAt": "2026-03-23T01:16:06Z",
+      "stargazerCount": 618,
+      "forkCount": 84,
+      "primaryLanguage": {
+        "name": "Rust"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "developer-tools"
+        },
+        {
+          "name": "rust"
+        },
+        {
+          "name": "search"
+        },
+        {
+          "name": "tui"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "Dicklesworthstone",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.396
+    },
+    {
+      "nameWithOwner": "Zackriya-Solutions/meetily",
+      "description": "Privacy first, AI meeting assistant with 4x faster Parakeet/Whisper live transcription, speaker diarization, and Ollama summarization built on Rust. 100% local processing. no cloud required. Meetily (Meetly Ai - https://meetily.ai) is the #1 Self-hosted,  Open-source Ai meeting note taker for macOS & Windows.  ",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "homepageUrl": "https://meetily.ai",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-12-26T12:52:14Z",
+      "pushedAt": "2026-03-16T06:52:04Z",
+      "updatedAt": "2026-03-23T01:01:21Z",
+      "stargazerCount": 10579,
+      "forkCount": 989,
+      "primaryLanguage": {
+        "name": "Rust"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-meeting-assistant"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "local-ai"
+        },
+        {
+          "name": "mac"
+        },
+        {
+          "name": "meeting-minutes"
+        },
+        {
+          "name": "meeting-notes"
+        },
+        {
+          "name": "offline-first"
+        },
+        {
+          "name": "ollama"
+        },
+        {
+          "name": "parakeet"
+        },
+        {
+          "name": "privacy-focused"
+        },
+        {
+          "name": "privacy-tools"
+        },
+        {
+          "name": "rust"
+        },
+        {
+          "name": "self-hosted"
+        },
+        {
+          "name": "speech-to-text"
+        },
+        {
+          "name": "transcription"
+        },
+        {
+          "name": "whisper"
+        },
+        {
+          "name": "whisper-cpp"
+        },
+        {
+          "name": "windows"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "Zackriya-Solutions",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 10.379
+    },
+    {
+      "nameWithOwner": "GoogleCloudPlatform/agent-starter-pack",
+      "description": "Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",
+      "url": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
+      "homepageUrl": "https://googlecloudplatform.github.io/agent-starter-pack/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-01-31T16:03:06Z",
+      "pushedAt": "2026-03-20T14:11:01Z",
+      "updatedAt": "2026-03-23T01:55:01Z",
+      "stargazerCount": 6014,
+      "forkCount": 1401,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agents"
+        },
+        {
+          "name": "gcp"
+        },
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "genai-agents"
+        },
+        {
+          "name": "generative-ai"
+        },
+        {
+          "name": "llmops"
+        },
+        {
+          "name": "mlops"
+        },
+        {
+          "name": "observability"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "GoogleCloudPlatform",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 10.279
+    },
+    {
+      "nameWithOwner": "steipete/gogcli",
+      "description": "Google Suite CLI: Gmail, GCal, GDrive, GContacts.",
+      "url": "https://github.com/steipete/gogcli",
+      "homepageUrl": "https://gogcli.sh",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2025-12-12T12:36:45Z",
+      "pushedAt": "2026-03-13T17:02:31Z",
+      "updatedAt": "2026-03-23T00:11:57Z",
+      "stargazerCount": 6465,
+      "forkCount": 489,
+      "primaryLanguage": {
+        "name": "Go"
+      },
+      "repositoryTopics": [
+        {
+          "name": "gcal"
+        },
+        {
+          "name": "gcontacts"
+        },
+        {
+          "name": "gdrive"
+        },
+        {
+          "name": "gmail"
+        },
+        {
+          "name": "google"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "steipete",
+      "source": "followed",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.256
+    },
+    {
+      "nameWithOwner": "boxyhq/saas-starter-kit",
+      "description": "\ud83d\udd25 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate \ud83d\ude80",
+      "url": "https://github.com/boxyhq/saas-starter-kit",
+      "homepageUrl": "https://boxyhq.com/blog/enterprise-ready-saas-starter-kit",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2022-07-13T12:41:52Z",
+      "pushedAt": "2026-03-22T23:15:51Z",
+      "updatedAt": "2026-03-22T23:09:38Z",
+      "stargazerCount": 4741,
+      "forkCount": 1190,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "boilerplate"
+        },
+        {
+          "name": "boilerplates"
+        },
+        {
+          "name": "hacktoberfest"
+        },
+        {
+          "name": "js-boilerplate"
+        },
+        {
+          "name": "next-auth"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "nodejs"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "saas"
+        },
+        {
+          "name": "saas-app"
+        },
+        {
+          "name": "saas-application"
+        },
+        {
+          "name": "saas-boilerplate"
+        },
+        {
+          "name": "saas-kit"
+        },
+        {
+          "name": "starter-kit"
+        },
+        {
+          "name": "starter-template"
+        },
+        {
+          "name": "tailwindcss"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "boxyhq",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.238
+    },
+    {
+      "nameWithOwner": "beclab/Olares",
+      "description": "Olares: An Open-Source Personal Cloud to Reclaim Your Data",
+      "url": "https://github.com/beclab/Olares",
+      "homepageUrl": "https://www.olares.com/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-04-29T05:43:58Z",
+      "pushedAt": "2026-03-22T19:03:06Z",
+      "updatedAt": "2026-03-22T23:15:47Z",
+      "stargazerCount": 4257,
+      "forkCount": 237,
+      "primaryLanguage": {
+        "name": "Go"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-privacy"
+        },
+        {
+          "name": "edge-ai"
+        },
+        {
+          "name": "home-automation"
+        },
+        {
+          "name": "home-cloud"
+        },
+        {
+          "name": "home-server"
+        },
+        {
+          "name": "homelab"
+        },
+        {
+          "name": "homeserver"
+        },
+        {
+          "name": "kubernetes"
+        },
+        {
+          "name": "local-ai"
+        },
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "model-serving"
+        },
+        {
+          "name": "personal-cloud"
+        },
+        {
+          "name": "self-hosted"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "ownerLogin": "beclab",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "infra_deploy"
+      ],
+      "score": 10.215
+    },
+    {
+      "nameWithOwner": "remorses/playwriter",
+      "description": "Chrome extension to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as CLI or MCP",
+      "url": "https://github.com/remorses/playwriter",
+      "homepageUrl": "https://playwriter.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-11-13T18:23:26Z",
+      "pushedAt": "2026-03-22T17:39:58Z",
+      "updatedAt": "2026-03-23T01:48:34Z",
+      "stargazerCount": 3187,
+      "forkCount": 133,
+      "primaryLanguage": {
+        "name": "HTML"
+      },
+      "repositoryTopics": [
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "playwright"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "remorses",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 10.152
+    },
+    {
+      "nameWithOwner": "google-marketing-solutions/crmint",
+      "description": "Reliable data integration & processing for advertisers",
+      "url": "https://github.com/google-marketing-solutions/crmint",
+      "homepageUrl": "https://google-marketing-solutions.github.io/crmint/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2018-06-27T09:01:33Z",
+      "pushedAt": "2026-03-19T17:46:53Z",
+      "updatedAt": "2026-03-12T18:00:14Z",
+      "stargazerCount": 212,
+      "forkCount": 98,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "appengine-python"
+        },
+        {
+          "name": "google-adwords"
+        },
+        {
+          "name": "google-analytics"
+        },
+        {
+          "name": "google-bigquery"
+        },
+        {
+          "name": "google-cloud-platform"
+        },
+        {
+          "name": "google-cloud-storage"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "google-marketing-solutions",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "infra_deploy",
+        "analytics_growth"
+      ],
+      "score": 10.148
+    },
+    {
+      "nameWithOwner": "benjitaylor/agentation",
+      "description": "The visual feedback tool for agents.",
+      "url": "https://github.com/benjitaylor/agentation",
+      "homepageUrl": "https://agentation.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2026-01-18T02:01:24Z",
+      "pushedAt": "2026-03-18T20:06:16Z",
+      "updatedAt": "2026-03-22T20:27:51Z",
+      "stargazerCount": 3007,
+      "forkCount": 232,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "design"
+        },
+        {
+          "name": "tools"
+        },
+        {
+          "name": "ui"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "benjitaylor",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 10.117
+    },
+    {
+      "nameWithOwner": "open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "url": "https://github.com/open-webui/open-webui",
+      "homepageUrl": "https://openwebui.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2023-10-06T22:08:27Z",
+      "pushedAt": "2026-03-22T11:59:56Z",
+      "updatedAt": "2026-03-23T01:54:54Z",
+      "stargazerCount": 128297,
+      "forkCount": 18128,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "llm-ui"
+        },
+        {
+          "name": "llm-webui"
+        },
+        {
+          "name": "llms"
+        },
+        {
+          "name": "mcp"
+        },
+        {
+          "name": "ollama"
+        },
+        {
+          "name": "ollama-webui"
+        },
+        {
+          "name": "open-webui"
+        },
+        {
+          "name": "openai"
+        },
+        {
+          "name": "openapi"
+        },
+        {
+          "name": "rag"
+        },
+        {
+          "name": "self-hosted"
+        },
+        {
+          "name": "ui"
+        },
+        {
+          "name": "webui"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "open-webui",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "frontend_app"
+      ],
+      "score": 10.0
+    },
+    {
+      "nameWithOwner": "google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "homepageUrl": "https://geminicli.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-04-17T17:04:31Z",
+      "pushedAt": "2026-03-23T01:52:19Z",
+      "updatedAt": "2026-03-23T01:54:10Z",
+      "stargazerCount": 98716,
+      "forkCount": 12529,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "cli"
+        },
+        {
+          "name": "gemini"
+        },
+        {
+          "name": "gemini-api"
+        },
+        {
+          "name": "mcp-client"
+        },
+        {
+          "name": "mcp-server"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "google-gemini",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.997
+    },
+    {
+      "nameWithOwner": "firecrawl/firecrawl",
+      "description": "\ud83d\udd25 The Web Data API for AI - Turn entire websites into LLM-ready markdown or structured data",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "homepageUrl": "https://firecrawl.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-04-15T21:02:29Z",
+      "pushedAt": "2026-03-23T00:22:36Z",
+      "updatedAt": "2026-03-23T01:54:09Z",
+      "stargazerCount": 96586,
+      "forkCount": 6557,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-crawler"
+        },
+        {
+          "name": "ai-scraping"
+        },
+        {
+          "name": "ai-search"
+        },
+        {
+          "name": "crawler"
+        },
+        {
+          "name": "data-extraction"
+        },
+        {
+          "name": "html-to-markdown"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "markdown"
+        },
+        {
+          "name": "scraper"
+        },
+        {
+          "name": "scraping"
+        },
+        {
+          "name": "web-crawler"
+        },
+        {
+          "name": "web-data"
+        },
+        {
+          "name": "web-data-extraction"
+        },
+        {
+          "name": "web-scraper"
+        },
+        {
+          "name": "web-scraping"
+        },
+        {
+          "name": "web-search"
+        },
+        {
+          "name": "webscraping"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "ownerLogin": "firecrawl",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation"
+      ],
+      "score": 9.992
+    },
+    {
+      "nameWithOwner": "GH05TCREW/pentestagent",
+      "description": "PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.",
+      "url": "https://github.com/GH05TCREW/pentestagent",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-05-15T22:28:38Z",
+      "pushedAt": "2026-03-15T22:17:51Z",
+      "updatedAt": "2026-03-22T20:16:18Z",
+      "stargazerCount": 1778,
+      "forkCount": 373,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-assistant"
+        },
+        {
+          "name": "ai-cybersecurity"
+        },
+        {
+          "name": "ai-hacking"
+        },
+        {
+          "name": "ai-security-tool"
+        },
+        {
+          "name": "blackbox-testing"
+        },
+        {
+          "name": "ctf-tools"
+        },
+        {
+          "name": "knowledge-graph"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "mcp-tools"
+        },
+        {
+          "name": "penetration-testing"
+        },
+        {
+          "name": "pentesting-tools"
+        },
+        {
+          "name": "red-teaming"
+        },
+        {
+          "name": "security-automation"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "GH05TCREW",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "infra_deploy"
+      ],
+      "score": 9.987
+    },
+    {
+      "nameWithOwner": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-10-09T19:45:18Z",
+      "pushedAt": "2026-03-19T20:26:22Z",
+      "updatedAt": "2026-03-23T01:55:06Z",
+      "stargazerCount": 105333,
+      "forkCount": 8462,
+      "primaryLanguage": {
+        "name": "Shell"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "obra",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.984
+    },
+    {
+      "nameWithOwner": "Dicklesworthstone/agentic_coding_flywheel_setup",
+      "description": "Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30 minutes: coding agents, session management, safety tools, and coordination infrastructure",
+      "url": "https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup",
+      "homepageUrl": "https://agent-flywheel.com/",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2025-12-20T03:17:03Z",
+      "pushedAt": "2026-03-22T19:43:07Z",
+      "updatedAt": "2026-03-23T00:43:32Z",
+      "stargazerCount": 1315,
+      "forkCount": 161,
+      "primaryLanguage": {
+        "name": "JavaScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agentic-ai"
+        },
+        {
+          "name": "agentic-workflow"
+        },
+        {
+          "name": "agentmail"
+        },
+        {
+          "name": "beads"
+        },
+        {
+          "name": "bv"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "Dicklesworthstone",
+      "source": "followed",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "infra_deploy"
+      ],
+      "score": 9.96
+    },
+    {
+      "nameWithOwner": "googleanalytics/ga-dev-tools",
+      "description": "A showcase of demos and tools built with the various Google Analytics APIs and Libraries.",
+      "url": "https://github.com/googleanalytics/ga-dev-tools",
+      "homepageUrl": "https://ga-dev-tools.web.app/",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2014-06-18T19:31:01Z",
+      "pushedAt": "2026-03-16T19:26:36Z",
+      "updatedAt": "2026-03-20T19:12:46Z",
+      "stargazerCount": 1514,
+      "forkCount": 604,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "googleanalytics",
+      "source": "followed",
+      "tags": [
+        "workflow_devtools",
+        "frontend_app",
+        "analytics_growth"
+      ],
+      "score": 9.957
+    },
+    {
+      "nameWithOwner": "viperrcrypto/Siftly",
+      "description": "Local Twitter/X bookmark organizer with AI categorization and mindmap visualization",
+      "url": "https://github.com/viperrcrypto/Siftly",
+      "homepageUrl": null,
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2026-03-04T05:22:52Z",
+      "pushedAt": "2026-03-11T04:15:31Z",
+      "updatedAt": "2026-03-23T01:55:16Z",
+      "stargazerCount": 1679,
+      "forkCount": 153,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "bookmarks"
+        },
+        {
+          "name": "categorization"
+        },
+        {
+          "name": "local-first"
+        },
+        {
+          "name": "mindmap"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "open-source"
+        },
+        {
+          "name": "productivity"
+        },
+        {
+          "name": "twitter"
+        },
+        {
+          "name": "typescript"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "viperrcrypto",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 9.952
+    },
+    {
+      "nameWithOwner": "github/spec-kit",
+      "description": "\ud83d\udcab Toolkit to help you get started with Spec-Driven Development",
+      "url": "https://github.com/github/spec-kit",
+      "homepageUrl": "https://github.github.com/spec-kit/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-08-21T22:54:31Z",
+      "pushedAt": "2026-03-20T22:32:38Z",
+      "updatedAt": "2026-03-23T01:55:36Z",
+      "stargazerCount": 80710,
+      "forkCount": 6857,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "copilot"
+        },
+        {
+          "name": "development"
+        },
+        {
+          "name": "engineering"
+        },
+        {
+          "name": "prd"
+        },
+        {
+          "name": "spec"
+        },
+        {
+          "name": "spec-driven"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "github",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.943
+    },
+    {
+      "nameWithOwner": "steel-dev/awesome-web-agents",
+      "description": "\ud83d\udd25 A list of tools, frameworks, and resources for building AI web agents",
+      "url": "https://github.com/steel-dev/awesome-web-agents",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2025-03-06T05:23:47Z",
+      "pushedAt": "2026-03-16T15:15:27Z",
+      "updatedAt": "2026-03-22T14:21:11Z",
+      "stargazerCount": 1343,
+      "forkCount": 147,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "awesome"
+        },
+        {
+          "name": "awesome-list"
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "llms"
+        },
+        {
+          "name": "llms-benchmarking"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "steel-dev",
+      "source": "followed",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 9.931
+    },
+    {
+      "nameWithOwner": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
+      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-03-05T16:38:29Z",
+      "pushedAt": "2026-03-09T12:48:57Z",
+      "updatedAt": "2026-03-23T01:54:32Z",
+      "stargazerCount": 132732,
+      "forkCount": 33566,
+      "primaryLanguage": null,
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "bolt"
+        },
+        {
+          "name": "cluely"
+        },
+        {
+          "name": "copilot"
+        },
+        {
+          "name": "cursor"
+        },
+        {
+          "name": "cursorai"
+        },
+        {
+          "name": "devin"
+        },
+        {
+          "name": "github-copilot"
+        },
+        {
+          "name": "lovable"
+        },
+        {
+          "name": "open-source"
+        },
+        {
+          "name": "perplexity"
+        },
+        {
+          "name": "replit"
+        },
+        {
+          "name": "system-prompts"
+        },
+        {
+          "name": "trae"
+        },
+        {
+          "name": "trae-ai"
+        },
+        {
+          "name": "trae-ide"
+        },
+        {
+          "name": "v0"
+        },
+        {
+          "name": "vscode"
+        },
+        {
+          "name": "windsurf"
+        },
+        {
+          "name": "windsurf-ai"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      },
+      "ownerLogin": "x1xhlol",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.929
+    },
+    {
+      "nameWithOwner": "TanStack/cli",
+      "description": "The official TanStack CLI - Project Scaffolding, MCP Server, Agent Skills Installation, etc",
+      "url": "https://github.com/TanStack/cli",
+      "homepageUrl": "https://tanstack.com/cli",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2025-02-14T20:27:40Z",
+      "pushedAt": "2026-03-19T21:03:07Z",
+      "updatedAt": "2026-03-19T21:03:11Z",
+      "stargazerCount": 1212,
+      "forkCount": 156,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "TanStack",
+      "source": "followed",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 9.925
+    },
+    {
+      "nameWithOwner": "OpenHands/OpenHands",
+      "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "homepageUrl": "https://openhands.dev",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-03-13T03:33:31Z",
+      "pushedAt": "2026-03-23T01:31:34Z",
+      "updatedAt": "2026-03-23T01:29:37Z",
+      "stargazerCount": 69560,
+      "forkCount": 8727,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agent"
+        },
+        {
+          "name": "artificial-intelligence"
+        },
+        {
+          "name": "chatgpt"
+        },
+        {
+          "name": "claude-ai"
+        },
+        {
+          "name": "cli"
+        },
+        {
+          "name": "developer-tools"
+        },
+        {
+          "name": "gpt"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "openai"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "other",
+        "name": "Other",
+        "spdx_id": "NOASSERTION",
+        "url": null,
+        "node_id": "MDc6TGljZW5zZTA="
+      },
+      "ownerLogin": "OpenHands",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.921
+    },
+    {
+      "nameWithOwner": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "url": "https://github.com/openai/codex",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-04-13T05:37:54Z",
+      "pushedAt": "2026-03-23T01:51:34Z",
+      "updatedAt": "2026-03-23T01:46:29Z",
+      "stargazerCount": 66911,
+      "forkCount": 8943,
+      "primaryLanguage": {
+        "name": "Rust"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "openai",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.913
+    },
+    {
+      "nameWithOwner": "unclecode/crawl4ai",
+      "description": "\ud83d\ude80\ud83e\udd16 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "homepageUrl": "https://crawl4ai.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-05-09T09:48:50Z",
+      "pushedAt": "2026-03-21T06:26:50Z",
+      "updatedAt": "2026-03-23T01:53:04Z",
+      "stargazerCount": 62402,
+      "forkCount": 6376,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "unclecode",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation"
+      ],
+      "score": 9.892
+    },
+    {
+      "nameWithOwner": "google/adk-js",
+      "description": "An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+      "url": "https://github.com/google/adk-js",
+      "homepageUrl": "https://google.github.io/adk-docs/",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-08-14T01:57:35Z",
+      "pushedAt": "2026-03-21T16:33:36Z",
+      "updatedAt": "2026-03-22T23:30:51Z",
+      "stargazerCount": 922,
+      "forkCount": 112,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agent"
+        },
+        {
+          "name": "agentic"
+        },
+        {
+          "name": "agentic-ai"
+        },
+        {
+          "name": "agents"
+        },
+        {
+          "name": "agents-sdk"
+        },
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "aiagentframework"
+        },
+        {
+          "name": "genai"
+        },
+        {
+          "name": "genai-chatbot"
+        },
+        {
+          "name": "llm"
+        },
+        {
+          "name": "llms"
+        },
+        {
+          "name": "multi-agent"
+        },
+        {
+          "name": "multi-agent-systems"
+        },
+        {
+          "name": "multi-agents"
+        },
+        {
+          "name": "multi-agents-collaboration"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "google",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools",
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 9.877
+    },
+    {
+      "nameWithOwner": "docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "url": "https://github.com/docling-project/docling",
+      "homepageUrl": "https://docling-project.github.io/docling",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-07-09T07:50:26Z",
+      "pushedAt": "2026-03-20T21:33:00Z",
+      "updatedAt": "2026-03-23T01:25:13Z",
+      "stargazerCount": 56309,
+      "forkCount": 3822,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "ai"
+        },
+        {
+          "name": "convert"
+        },
+        {
+          "name": "document-parser"
+        },
+        {
+          "name": "document-parsing"
+        },
+        {
+          "name": "documents"
+        },
+        {
+          "name": "docx"
+        },
+        {
+          "name": "html"
+        },
+        {
+          "name": "markdown"
+        },
+        {
+          "name": "pdf"
+        },
+        {
+          "name": "pdf-converter"
+        },
+        {
+          "name": "pdf-to-json"
+        },
+        {
+          "name": "pdf-to-text"
+        },
+        {
+          "name": "pptx"
+        },
+        {
+          "name": "tables"
+        },
+        {
+          "name": "xlsx"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "docling-project",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "workflow_devtools"
+      ],
+      "score": 9.864
+    },
+    {
+      "nameWithOwner": "TanStack/query",
+      "description": "\ud83e\udd16 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "url": "https://github.com/TanStack/query",
+      "homepageUrl": "https://tanstack.com/query",
+      "isArchived": false,
+      "isFork": false,
+      "isTemplate": false,
+      "createdAt": "2019-09-10T19:23:58Z",
+      "pushedAt": "2026-03-23T00:50:23Z",
+      "updatedAt": "2026-03-22T22:16:14Z",
+      "stargazerCount": 48892,
+      "forkCount": 3739,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "async"
+        },
+        {
+          "name": "cache"
+        },
+        {
+          "name": "data"
+        },
+        {
+          "name": "fetch"
+        },
+        {
+          "name": "graphql"
+        },
+        {
+          "name": "hooks"
+        },
+        {
+          "name": "query"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "rest"
+        },
+        {
+          "name": "solid"
+        },
+        {
+          "name": "stale"
+        },
+        {
+          "name": "stale-while-revalidate"
+        },
+        {
+          "name": "svelte"
+        },
+        {
+          "name": "typescript"
+        },
+        {
+          "name": "update"
+        },
+        {
+          "name": "vue"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "TanStack",
+      "source": "followed",
+      "tags": [
+        "ai_agents",
+        "frontend_app"
+      ],
+      "score": 9.845
+    },
+    {
+      "nameWithOwner": "nanobrowser/nanobrowser",
+      "description": "Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator.",
+      "url": "https://github.com/nanobrowser/nanobrowser",
+      "homepageUrl": "https://nanobrowser.ai",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2024-12-31T08:11:27Z",
+      "pushedAt": "2025-11-24T11:10:03Z",
+      "updatedAt": "2026-03-23T01:06:13Z",
+      "stargazerCount": 12510,
+      "forkCount": 1309,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agent"
+        },
+        {
+          "name": "ai"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "ai-tools"
+        },
+        {
+          "name": "automation"
+        },
+        {
+          "name": "browser"
+        },
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "browser-use"
+        },
+        {
+          "name": "chrome-extension"
+        },
+        {
+          "name": "comet"
+        },
+        {
+          "name": "dia"
+        },
+        {
+          "name": "extension"
+        },
+        {
+          "name": "manus"
+        },
+        {
+          "name": "mariner"
+        },
+        {
+          "name": "multi-agent"
+        },
+        {
+          "name": "n8n"
+        },
+        {
+          "name": "nano"
+        },
+        {
+          "name": "opensource"
+        },
+        {
+          "name": "playwright"
+        },
+        {
+          "name": "web-automation"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "licenseInfo": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "ownerLogin": "nanobrowser",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "browser_automation",
+        "workflow_devtools"
+      ],
+      "score": 9.802
+    },
+    {
+      "nameWithOwner": "gsd-build/get-shit-done",
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by T\u00c2CHES.",
+      "url": "https://github.com/gsd-build/get-shit-done",
+      "homepageUrl": "",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-12-14T14:17:12Z",
+      "pushedAt": "2026-03-22T18:21:34Z",
+      "updatedAt": "2026-03-23T01:54:27Z",
+      "stargazerCount": 38963,
+      "forkCount": 3161,
+      "primaryLanguage": {
+        "name": "JavaScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "claude-code"
+        },
+        {
+          "name": "context-engineering"
+        },
+        {
+          "name": "meta-prompting"
+        },
+        {
+          "name": "spec-driven-development"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "gsd-build",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "frontend_app"
+      ],
+      "score": 9.795
+    },
+    {
+      "nameWithOwner": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
+      "url": "https://github.com/666ghj/MiroFish",
+      "homepageUrl": "https://mirofish.ai",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2025-11-26T04:23:02Z",
+      "pushedAt": "2026-03-20T02:58:01Z",
+      "updatedAt": "2026-03-23T01:55:02Z",
+      "stargazerCount": 39794,
+      "forkCount": 5392,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "repositoryTopics": [
+        {
+          "name": "agent-memory"
+        },
+        {
+          "name": "financial-forecasting"
+        },
+        {
+          "name": "future-prediction"
+        },
+        {
+          "name": "knowledge-graph"
+        },
+        {
+          "name": "llms"
+        },
+        {
+          "name": "multi-agent-simulation"
+        },
+        {
+          "name": "public-opinion-analysis"
+        },
+        {
+          "name": "python3"
+        },
+        {
+          "name": "social-prediction"
+        },
+        {
+          "name": "swarm-intelligence"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0",
+        "node_id": "MDc6TGljZW5zZTE="
+      },
+      "ownerLogin": "666ghj",
+      "source": "starred",
+      "tags": [
+        "ai_agents",
+        "infra_deploy"
+      ],
+      "score": 9.789
+    },
+    {
+      "nameWithOwner": "DataTalksClub/data-engineering-zoomcamp",
+      "description": "Data Engineering Zoomcamp is a free 9-week course on building production-ready data pipelines. The next cohort starts in January 2026. Join the course here \ud83d\udc47\ud83c\udffc",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "homepageUrl": "https://airtable.com/appzbS8Pkg9PL254a/shr6oVXeQvSI5HuWD",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2021-10-21T09:32:50Z",
+      "pushedAt": "2026-03-19T14:23:14Z",
+      "updatedAt": "2026-03-23T01:22:29Z",
+      "stargazerCount": 39227,
+      "forkCount": 7890,
+      "primaryLanguage": {
+        "name": "Jupyter Notebook"
+      },
+      "repositoryTopics": [
+        {
+          "name": "course"
+        },
+        {
+          "name": "data-engineering"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "docker"
+        },
+        {
+          "name": "free"
+        },
+        {
+          "name": "kafka"
+        },
+        {
+          "name": "kestra"
+        },
+        {
+          "name": "spark"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": null,
+      "ownerLogin": "DataTalksClub",
+      "source": "starred",
+      "tags": [
+        "frontend_app",
+        "infra_deploy"
+      ],
+      "score": 9.78
+    },
+    {
+      "nameWithOwner": "xyflow/xyflow",
+      "description": "React Flow |\u00a0Svelte Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev) or Svelte (https://svelteflow.dev). Ready out-of-the-box and infinitely customizable.",
+      "url": "https://github.com/xyflow/xyflow",
+      "homepageUrl": "https://xyflow.com",
+      "isArchived": false,
+      "isFork": false,
+      "createdAt": "2019-07-15T14:47:30Z",
+      "pushedAt": "2026-03-19T17:33:25Z",
+      "updatedAt": "2026-03-23T00:50:57Z",
+      "stargazerCount": 35789,
+      "forkCount": 2332,
+      "primaryLanguage": {
+        "name": "TypeScript"
+      },
+      "repositoryTopics": [
+        {
+          "name": "flowchart"
+        },
+        {
+          "name": "graph"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "node-based-ui"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "react-flow"
+        },
+        {
+          "name": "svelte"
+        },
+        {
+          "name": "svelte-flow"
+        },
+        {
+          "name": "typescript"
+        },
+        {
+          "name": "typescript-library"
+        },
+        {
+          "name": "workflow"
+        }
+      ],
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "licenseInfo": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "ownerLogin": "xyflow",
+      "source": "starred",
+      "tags": [
+        "workflow_devtools",
+        "frontend_app"
+      ],
+      "score": 9.76
+    }
+  ]
+}
